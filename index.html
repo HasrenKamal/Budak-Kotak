@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Budak Kotak</title>
+<meta name="claude:search" content="Budak Kotak is a free 3D browser game set in a small Malaysian village. You play a kid with a cardboard box for a head, walk or cycle around, and earn stars by fishing, delivering food, counting change at a fruit stall, colouring batik, playing keep-up and congkak, and racing bikes. Bright blocky low-poly look, in Bahasa Melayu and English, with easy, normal and challenge levels. A village life sim, open-world kampung adventure and set of learning minigames.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1f9bb2">
+<meta name="description" content="Permainan 3D kampung Malaysia untuk semua peringkat umur.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Grandstander:wght@700;800;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="title">
+<canvas id="world" aria-label="Kampung Kotak"></canvas>
+
+<main id="title">
+  <h1>Budak <br>Kotak</h1>
+  <p data-en="Work, play and explore a Malaysian village. For kids, parents and grandparents.">Kerja, main dan jelajah kampung. Untuk anak, ibu bapa, datuk dan nenek.</p>
+  <div id="modes"></div>
+  <div class="row"><button id="play" class="btn main" type="button">Main sekarang</button><button id="lang" class="btn" type="button">English</button></div>
+</main>
+
+<div id="hud">
+  <div id="purse">
+    <span id="coins"><i class="coin"></i><b>0</b></span>
+    <span id="stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.600 7.200.8-5.400 4.800 1.600 7L12 17.600l-6.400 3.600 1.600-7L1.800 9.400 9 8.600z"/></svg><b>0/21</b></span>
+    <span id="boxes"><i class="kotak"></i><b>0/12</b></span>
+  </div>
+  <button id="goal" type="button"><small data-en="Next">Seterusnya</small><span></span></button>
+  <div id="job" hidden><span></span><button id="quit" type="button" data-icon="x" data-lab="Berhenti|Stop"></button><u><i></i></u></div>
+  <nav>
+    <button id="mapbtn" type="button" data-lab="Peta|Map"><canvas id="mini" width="240" height="240"></canvas></button>
+    <button id="book" class="round" type="button" data-icon="book" data-lab="Buku skrap|Scrapbook"></button>
+    <button id="gear" class="round" type="button" data-icon="gear" data-lab="Tetapan|Settings"></button>
+  </nav>
+  <div id="stick" aria-hidden="true"><i></i></div>
+  <div id="acts">
+    <button id="ride" type="button" aria-pressed="false" data-icon="bike"><span data-en="Ride">Kayuh</span></button>
+    <button id="jump" type="button" data-icon="jump"><span data-en="Jump">Lompat</span></button>
+  </div>
+  <button id="use" type="button" hidden><kbd>E</kbd><span></span></button>
+  <div id="count" aria-live="assertive"></div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<div id="back" hidden></div>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/world.js"></script>
+<script src="js/people.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/games.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
