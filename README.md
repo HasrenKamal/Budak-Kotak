@@ -6,6 +6,8 @@ Permainan 3D dalam pelayar tentang seorang budak berkepala kotak di sebuah kampu
 
 *A 3D browser game about a box-headed kid in a Malaysian village. Free, no ads, no accounts, works on phones and computers.*
 
+**Main di sini / Play here: https://hasrenkamal.github.io/Budak-Kotak/**
+
 ## Cara main / How to play
 
 Buka `index.html` dalam pelayar. Tiada pemasangan atau binaan diperlukan. *(Open `index.html` in a browser. Nothing to install or build.)*
